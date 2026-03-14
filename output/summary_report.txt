@@ -1,0 +1,23 @@
+Trader Behavior Insights - Summary Report
+=========================================
+
+1. Overall Performance by Sentiment:
+                Total_Trades  Total_Volume_USD   Total_PnL  Average_PnL  Win_Rate_%
+classification                                                                     
+Extreme Fear           21400      1.144843e+08   739110.25        34.54       37.06
+Fear                   61837      4.833248e+08  3357155.44        54.29       42.08
+Neutral                37686      1.802421e+08  1292920.68        34.31       39.70
+Greed                  50303      2.885825e+08  2150129.27        42.74       38.48
+Extreme Greed          39992      1.244652e+08  2715171.31        67.89       46.49
+
+2. Trading Activity (Buy vs Sell) by Sentiment:
+                Count               Volume              
+Side              BUY   SELL           BUY          SELL
+classification                                          
+Extreme Fear    10935  10465  5.644103e+07  5.804323e+07
+Extreme Greed   17940  22052  6.033284e+07  6.413232e+07
+Fear            30270  31567  2.468417e+08  2.364830e+08
+Greed           24576  25727  1.549883e+08  1.335942e+08
+Neutral         18969  18717  7.362647e+07  1.066156e+08
+
+End of Report.
